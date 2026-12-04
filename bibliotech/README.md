@@ -52,11 +52,11 @@ Hoje, a biblioteca do campus controla os empréstimos em um caderno. Isso gera e
 - **Livro** ganhou o atributo `disponivel: boolean`, porque `estaDisponivel()` precisava dele.
 - **Leitor** ganhou `livrosEmMaos: int`, porque `podePegarEmprestado()` compara com o limite.
 
-## 6. Como executar
+## 6. Como executar (versão inicial em memória — Aula 41)
 
 No Codespace, dentro da pasta `bibliotech`:
 
-```bash
+
 javac *.java
 java TesteRequisitos
 java TelaBiblioteca
